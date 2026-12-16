@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+
+# CMake build files
+out/
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Other temporary files
+*.log
