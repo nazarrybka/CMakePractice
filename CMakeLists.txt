@@ -2,12 +2,8 @@
 
 project(CMakeProject1 C)
 
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_C_STANDARD_REQUIRED ON)
-
-add_executable(CMakeProject1
-    src/main.c
-    src/functions.c
-)
-
-target_include_directories(CMakeProject1 PRIVATE include)
+add_subdirectory(Attestation/Task1_Expressions)
+add_subdirectory(Attestation/Task2_ArraysAndPointers)
+add_subdirectory(Attestation/Task3_Lines)
+add_subdirectory(Attestation/Task4_Structures)
+add_subdirectory(Attestation/Task5_TextFiles)

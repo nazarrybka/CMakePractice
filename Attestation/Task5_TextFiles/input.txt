@@ -1,0 +1,5 @@
+101;Kyiv;120
+102;Lviv;80
+103;Odesa;150
+104;Dnipro;60
+105;Kharkiv;abc
